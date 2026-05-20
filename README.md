@@ -1,0 +1,2 @@
+# rbl-script
+autoparry
